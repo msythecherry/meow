@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pet the Cat</title>
+</head>
+<body>
+    <div id="container">
+<div id="main">
+<p id="scorecs"> score: <span id="sco">0</span></p>
+<img id="kitpic" src="pics/Needy.png" alt="needy cat" width="350px" height="350px">
+<button id="butt" type="button" onclick="pet()"></button>
+<p id="statcs">status: <span id="stat">needy</span></p>
+<p id="com">meow</p>
+</div>
+<div id="inst">
+    <p id="tit">Pet the Cat</p>
+    <p id="desc">This cat is Diva. He is a Diva. He is in dire need of pets because he is a Diva and he deserves it. He is a very needy and cute kitty and loves attention and food. He is also prone to very unpredictable mood swings like the Diva he is. Please pet Diva:)</p>
+    <p id="in">Instructions</p>
+    <p id="todo">Pet Diva</p>
+    <p id="sclist">Score</p>
+    <ul id="sclistitems">
+        <li>Happy Diva - 1</li>
+        <li>Annoyed Diva - 2</li>
+        <li>Angry Diva - game over</li>
+    </ul>
+    <p id="credit">By Msy, a Diva lover<3</p>
+</div>
+ <div id="game">
+    <h3 id="gotit">GAME OVER</h3>
+    <p id="godeet"> score: <span id="scoredisp"></span></p>
+    <button id="butres" onclick="restart()">try again</button>
+</div>
+</div>
+    <script src="magic.js"></script>
+</body>
+</html>
